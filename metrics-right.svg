@@ -53,7 +53,7 @@
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                         <path fill-rule="evenodd" d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25zm0 2.445L6.615 5.5a.75.75 0 01-.564.41l-3.097.45 2.24 2.184a.75.75 0 01.216.664l-.528 3.084 2.769-1.456a.75.75 0 01.698 0l2.77 1.456-.53-3.084a.75.75 0 01.216-.664l2.24-2.183-3.096-.45a.75.75 0 01-.564-.41L8 2.694v.001z"/>
                                     </svg>
-                                    16 Stargazers
+                                    18 Stargazers
                                 </div>
                                 <div class="field">
                                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -87,14 +87,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="199.8578193312647" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="199.8578193312647" y="0" width="148.65801977786154" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="348.5158391091262" y="0" width="98.27958495490532" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="446.7954240640315" y="0" width="5.661893918742568" height="8" fill="#222c37"/>
-                    <rect mask="url(#languages-bar)" x="452.4573179827741" y="0" width="2.844943189397674" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="455.30226117217177" y="0" width="2.4755238233332366" height="8" fill="#012456"/>
-                    <rect mask="url(#languages-bar)" x="457.777784995505" y="0" width="2.190305947858365" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="459.9680909433634" y="0" width="0.031909056636603546" height="8" fill="#427819"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="199.85002539471185" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="199.85002539471185" y="0" width="148.65222250068675" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="348.50224789539857" y="0" width="98.27575230601452" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="446.7780002014131" y="0" width="5.6616731195658385" height="8" fill="#222c37"/>
+                    <rect mask="url(#languages-bar)" x="452.4396733209789" y="0" width="2.862771050821879" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="455.3024443718008" y="0" width="2.4754272843252627" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="457.7778716561261" y="0" width="2.1902205316077223" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="459.9680921877338" y="0" width="0.03190781226616201" height="8" fill="#427819"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -164,7 +164,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>StArraySharp/AssetRipperPatcher</span>
-                                        <span>starred 5 days ago</span>
+                                        <span>starred 6 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Patch assetripper to add more features</div>
@@ -217,7 +217,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>PrismMods/Quartz</span>
-                                        <span>starred 25 days ago</span>
+                                        <span>starred 26 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">An all in one ADOFAI mod</div>
@@ -270,7 +270,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>pding4569/StutterFix</span>
-                                        <span>starred 29 days ago</span>
+                                        <span>starred Nov 02 2026</span>
                                     </div>
                                 </div>
                                 <div class="field description">얼불춤(ADOFAI) 고사양 맵의 프레임 멈춤을 줄이는 Unity Mod Manager 모드</div>
@@ -367,7 +367,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 1 Dec 2026, 20:57:57 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 3 Dec 2026, 03:06:19 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
